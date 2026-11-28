@@ -45,6 +45,20 @@ advisories:
     affected:
       - type: model
         ids: [qwen-3-32b]
+  - id: xai/grok-code-fast
+    title: xAI model grok-code-fast deprecated (dates via LiteLLM)
+    vendor: xAI
+    kind: shutdown
+    effective: 2026-05-15
+    summary: >-
+      LiteLLM's model map lists deprecation dates (xAI: 2026-05-15). The earliest is used. These
+      are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.x.ai/docs/models]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [grok-code-fast]
   - id: xai/grok-code-fast-1
     title: xAI model grok-code-fast-1 deprecated (dates via LiteLLM)
     vendor: xAI
@@ -59,6 +73,20 @@ advisories:
     affected:
       - type: model
         ids: [grok-code-fast-1]
+  - id: xai/grok-code-fast-1-0825
+    title: xAI model grok-code-fast-1-0825 deprecated (dates via LiteLLM)
+    vendor: xAI
+    kind: shutdown
+    effective: 2026-05-15
+    summary: >-
+      LiteLLM's model map lists deprecation dates (xAI: 2026-05-15). The earliest is used. These
+      are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.x.ai/docs/models]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [grok-code-fast-1-0825]
   - id: xai/grok-imagine-image-pro
     title: xAI model grok-imagine-image-pro deprecated (dates via LiteLLM)
     vendor: xAI

@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "registry_date": "2026-11-27",
- "count": 228,
+ "count": 230,
  "origins": {
   "curated": 147,
   "endoflife.date": 21,
-  "litellm": 60
+  "litellm": 62
  },
  "advisories": [
   {
@@ -1978,6 +1978,27 @@
    ]
   },
   {
+   "id": "xai/grok-code-fast",
+   "title": "xAI model grok-code-fast deprecated (dates via LiteLLM)",
+   "vendor": "xAI",
+   "kind": "shutdown",
+   "effective": "2026-05-15",
+   "summary": "LiteLLM's model map lists deprecation dates (xAI: 2026-05-15). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://docs.x.ai/docs/models"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "grok-code-fast"
+     ]
+    }
+   ]
+  },
+  {
    "id": "xai/grok-code-fast-1",
    "title": "xAI model grok-code-fast-1 deprecated (dates via LiteLLM)",
    "vendor": "xAI",
@@ -1994,6 +2015,27 @@
      "type": "model",
      "ids": [
       "grok-code-fast-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xai/grok-code-fast-1-0825",
+   "title": "xAI model grok-code-fast-1-0825 deprecated (dates via LiteLLM)",
+   "vendor": "xAI",
+   "kind": "shutdown",
+   "effective": "2026-05-15",
+   "summary": "LiteLLM's model map lists deprecation dates (xAI: 2026-05-15). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://docs.x.ai/docs/models"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "grok-code-fast-1-0825"
      ]
     }
    ]
