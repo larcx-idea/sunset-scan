@@ -1,7 +1,8 @@
 name: sync-upstream
 # Imports model retirements from endoflife.date and LiteLLM and opens a PR when they change.
 # Opens a PR if "Allow GitHub Actions to create and approve pull requests" is on;
-# otherwise it pushes the branch and opens an issue that links to it.
+# otherwise it pushes the branch and opens an issue that links to it (or updates the
+# sync issue that is already open, so there is never more than one).
 on:
   schedule:
     - cron: "41 5 * * *"
@@ -29,6 +30,20 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- registry src/sunset_scan/data; then echo "No upstream changes."; exit 0; fi
+          prefix="registry: upstream sync ready on "
+          # Keep one open sync issue: skip if it already offers these exact changes,
+          # otherwise repoint it at the new branch instead of opening another issue.
+          open=$(gh issue list --state open --limit 100 --json number,title,author | jq -r --arg p "$prefix" \
+            '[.[] | select(.author.login == "app/github-actions" and (.title | startswith($p)))]
+             | sort_by(.number) | .[0] // empty | "\(.number) \(.title | ltrimstr($p))"') || open=""
+          num="${open%% *}"; old="${open#* }"
+          if [ -n "$open" ] && [[ "$old" =~ ^sync/upstream-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            if git fetch -q --depth 1 origin "refs/heads/$old" && git diff --quiet FETCH_HEAD -- registry src/sunset_scan/data; then
+              echo "Issue #$num already offers these changes on $old."; exit 0
+            fi
+          else
+            open=""
+          fi
           branch="sync/upstream-$(date -u +%Y-%m-%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -36,6 +51,11 @@ jobs:
           git add registry src/sunset_scan/data
           git commit -m "registry: sync endoflife.date and LiteLLM"
           git push -u origin "$branch"
-          gh pr create --title "registry: sync upstream model retirements" --body-file sync.txt || \
-            gh issue create --title "registry: upstream sync ready on $branch" \
-              --body "Open a PR from https://github.com/${{ github.repository }}/compare/$branch (Actions may not open PRs in this org). $(cat sync.txt)"
+          gh pr create --title "registry: sync upstream model retirements" --body-file sync.txt && exit 0
+          body="Open a PR from https://github.com/${{ github.repository }}/compare/$branch (Actions may not open PRs in this org). $(cat sync.txt)"
+          if [ -n "$open" ]; then
+            gh issue edit "$num" --title "$prefix$branch" --body "$body"
+            gh issue comment "$num" --body "Upstream changed again: this issue now points at $branch (supersedes $old)."
+          else
+            gh issue create --title "$prefix$branch" --body "$body"
+          fi
