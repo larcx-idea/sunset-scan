@@ -45,6 +45,20 @@ advisories:
     affected:
       - type: model
         ids: [qwen-3-32b]
+  - id: mistral/devstral-small-latest
+    title: Mistral AI model devstral-small-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-03-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-03-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [devstral-small-latest]
   - id: xai/grok-code-fast
     title: xAI model grok-code-fast deprecated (dates via LiteLLM)
     vendor: xAI
@@ -129,6 +143,20 @@ advisories:
     affected:
       - type: model
         ids: [llama3.1-8b]
+  - id: mistral/pixtral-large-latest
+    title: Mistral AI model pixtral-large-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-05-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-05-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [pixtral-large-latest]
   - id: google/gemini-3-pro-image-preview
     title: Google model gemini-3-pro-image-preview deprecated (dates via LiteLLM)
     vendor: Google
@@ -199,6 +227,76 @@ advisories:
     affected:
       - type: model
         ids: [gemini-2.5-computer-use-preview-10-2025]
+  - id: mistral/devstral-latest
+    title: Mistral AI model devstral-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-07-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-07-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [devstral-latest]
+  - id: mistral/devstral-medium-latest
+    title: Mistral AI model devstral-medium-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-07-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-07-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [devstral-medium-latest]
+  - id: mistral/magistral-medium-latest
+    title: Mistral AI model magistral-medium-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-07-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-07-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [magistral-medium-latest]
+  - id: mistral/magistral-small-latest
+    title: Mistral AI model magistral-small-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-07-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-07-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [magistral-small-latest]
+  - id: mistral/open-mistral-nemo
+    title: Mistral AI model open-mistral-nemo deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-07-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-07-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [open-mistral-nemo]
   - id: moonshot/kimi-k2.5
     title: Moonshot AI model kimi-k2.5 deprecated (dates via LiteLLM)
     vendor: Moonshot AI
@@ -474,6 +572,20 @@ advisories:
     affected:
       - type: model
         ids: [deep-research-pro-preview-12-2025]
+  - id: mistral/glm-5-2
+    title: Mistral AI model glm-5-2 deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-10-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-10-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [glm-5-2]
   - id: mistral/zai-glm-5-2
     title: Mistral AI model zai-glm-5-2 deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -814,6 +926,20 @@ advisories:
     affected:
       - type: model
         ids: [mistral-medium-3-5]
+  - id: mistral/mistral-medium-latest
+    title: Mistral AI model mistral-medium-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-medium-latest]
   - id: mistral/voxtral-mini-2602
     title: Mistral AI model voxtral-mini-2602 deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -828,6 +954,34 @@ advisories:
     affected:
       - type: model
         ids: [voxtral-mini-2602]
+  - id: mistral/voxtral-mini-latest
+    title: Mistral AI model voxtral-mini-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [voxtral-mini-latest]
+  - id: mistral/voxtral-mini-realtime-latest
+    title: Mistral AI model voxtral-mini-realtime-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [voxtral-mini-realtime-latest]
   - id: mistral/voxtral-mini-transcribe-realtime-2602
     title: Mistral AI model voxtral-mini-transcribe-realtime-2602 deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -876,13 +1030,10 @@ advisories:
     kind: shutdown
     effective: 2028-05-14
     summary: >-
-      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2028-05-14; Google (Vertex
-      AI): 2028-05-20). The earliest is used. These are community-maintained; confirm on the
-      provider's page.
+      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2028-05-14). The earliest
+      is used. These are community-maintained; confirm on the provider's page.
     source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
-    references:
-      - https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
-      - https://ai.google.dev/gemini-api/docs/deprecations
+    references: [https://ai.google.dev/gemini-api/docs/deprecations]
     origin: litellm
     affected:
       - type: model
