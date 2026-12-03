@@ -3,8 +3,8 @@
  "registry_date": "2026-11-27",
  "count": 246,
  "origins": {
-  "curated": 147,
-  "endoflife.date": 23,
+  "curated": 148,
+  "endoflife.date": 22,
   "litellm": 76
  },
  "advisories": [
@@ -5331,24 +5331,19 @@
   },
   {
    "id": "openai/gpt-live-1",
-   "title": "OpenAI API retirement: gpt-live-1",
+   "title": "OpenAI API shutdown: gpt-live-1",
    "vendor": "OpenAI",
    "kind": "shutdown",
    "effective": "2027-06-01",
    "announced": "2026-12-01",
    "replacement": "gpt-live-1.1",
-   "summary": "Imported from endoflife.date (openai-api-models): deprecated 2026-12-01, retires 2027-06-01.",
+   "summary": "Curated because endoflife.date lists gpt-live-1.1 as an alias of gpt-live-1, which would flag the replacement. OpenAI's page (checked 2026-12-03) deprecates only gpt-live-1.",
    "source": "https://developers.openai.com/api/docs/deprecations",
-   "references": [
-    "https://endoflife.date/openai-api-models"
-   ],
-   "origin": "endoflife.date",
    "affected": [
     {
      "type": "model",
      "ids": [
-      "gpt-live-1",
-      "gpt-live-1.1"
+      "gpt-live-1"
      ]
     }
    ]

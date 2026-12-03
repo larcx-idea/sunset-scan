@@ -457,6 +457,20 @@ advisories:
     affected:
       - type: model
         ids: [gpt-5.1, gpt-5.1-2025-11-13]
+  - id: openai/gpt-live-1
+    title: 'OpenAI API shutdown: gpt-live-1'
+    vendor: OpenAI
+    kind: shutdown
+    effective: 2027-06-01
+    announced: 2026-12-01
+    replacement: gpt-live-1.1
+    summary: >-
+      Curated because endoflife.date lists gpt-live-1.1 as an alias of gpt-live-1, which
+      would flag the replacement. OpenAI's page (checked 2026-12-03) deprecates only gpt-live-1.
+    source: https://developers.openai.com/api/docs/deprecations
+    affected:
+      - type: model
+        ids: [gpt-live-1]
   - id: openai/gpt-3.5-turbo
     title: 'OpenAI API shutdown: gpt-3.5-turbo, gpt-3.5-turbo-0125, gpt-3.5-turbo-completions'
     vendor: OpenAI
