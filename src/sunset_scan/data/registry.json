@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "registry_date": "2026-11-27",
- "count": 241,
+ "count": 246,
  "origins": {
   "curated": 147,
-  "endoflife.date": 21,
-  "litellm": 73
+  "endoflife.date": 23,
+  "litellm": 76
  },
  "advisories": [
   {
@@ -4132,6 +4132,27 @@
    ]
   },
   {
+   "id": "google/gemini-4-argon",
+   "title": "Google model gemini-4-argon deprecated (dates via LiteLLM)",
+   "vendor": "Google",
+   "kind": "shutdown",
+   "effective": "2026-12-15",
+   "summary": "LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-15). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://ai.google.dev/gemini-api/docs/deprecations"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "gemini-4-argon"
+     ]
+    }
+   ]
+  },
+  {
    "id": "openai/fine-tuning-job-creation",
    "title": "OpenAI self-serve fine-tuning job creation ends",
    "vendor": "OpenAI",
@@ -4212,6 +4233,48 @@
      "type": "model",
      "ids": [
       "gemini-3.1-flash-tts-preview"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mistral/codestral-2508",
+   "title": "Mistral AI model codestral-2508 deprecated (dates via LiteLLM)",
+   "vendor": "Mistral AI",
+   "kind": "shutdown",
+   "effective": "2026-12-31",
+   "summary": "LiteLLM's model map lists deprecation dates (Mistral AI: 2026-12-31). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://docs.mistral.ai/getting-started/models/"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "codestral-2508"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mistral/codestral-latest",
+   "title": "Mistral AI model codestral-latest deprecated (dates via LiteLLM)",
+   "vendor": "Mistral AI",
+   "kind": "shutdown",
+   "effective": "2026-12-31",
+   "summary": "LiteLLM's model map lists deprecation dates (Mistral AI: 2026-12-31). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://docs.mistral.ai/getting-started/models/"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "codestral-latest"
      ]
     }
    ]
@@ -5263,6 +5326,53 @@
      "type": "pattern",
      "pattern": "(?:graph|meta|fb|facebook)[a-z_]*version[\"']?\\s*[=:]\\s*[\"']?v22\\.0(?![0-9])",
      "flags": "i"
+    }
+   ]
+  },
+  {
+   "id": "openai/gpt-live-1",
+   "title": "OpenAI API retirement: gpt-live-1",
+   "vendor": "OpenAI",
+   "kind": "shutdown",
+   "effective": "2027-06-01",
+   "announced": "2026-12-01",
+   "replacement": "gpt-live-1.1",
+   "summary": "Imported from endoflife.date (openai-api-models): deprecated 2026-12-01, retires 2027-06-01.",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "references": [
+    "https://endoflife.date/openai-api-models"
+   ],
+   "origin": "endoflife.date",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "gpt-live-1",
+      "gpt-live-1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "openai/gpt-realtime-2",
+   "title": "OpenAI API retirement: gpt-realtime-2",
+   "vendor": "OpenAI",
+   "kind": "shutdown",
+   "effective": "2027-06-01",
+   "announced": "2026-12-01",
+   "replacement": "gpt-realtime-2.1",
+   "summary": "Imported from endoflife.date (openai-api-models): deprecated 2026-12-01, retires 2027-06-01.",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "references": [
+    "https://endoflife.date/openai-api-models"
+   ],
+   "origin": "endoflife.date",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "gpt-realtime-2"
+     ]
     }
    ]
   },

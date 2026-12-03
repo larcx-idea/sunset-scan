@@ -712,6 +712,20 @@ advisories:
     affected:
       - type: model
         ids: [gemini-live-2.5-flash-native-audio]
+  - id: google/gemini-4-argon
+    title: Google model gemini-4-argon deprecated (dates via LiteLLM)
+    vendor: Google
+    kind: shutdown
+    effective: 2026-12-15
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-15). The earliest
+      is used. These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://ai.google.dev/gemini-api/docs/deprecations]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [gemini-4-argon]
   - id: google/gemini-2.5-flash-preview-tts
     title: Google model gemini-2.5-flash-preview-tts deprecated (dates via LiteLLM)
     vendor: Google
@@ -754,6 +768,34 @@ advisories:
     affected:
       - type: model
         ids: [gemini-3.1-flash-tts-preview]
+  - id: mistral/codestral-2508
+    title: Mistral AI model codestral-2508 deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-12-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-12-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [codestral-2508]
+  - id: mistral/codestral-latest
+    title: Mistral AI model codestral-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-12-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-12-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [codestral-latest]
   - id: anthropic/claude-opus-4-5
     title: Anthropic model claude-opus-4-5 deprecated (dates via LiteLLM)
     vendor: Anthropic

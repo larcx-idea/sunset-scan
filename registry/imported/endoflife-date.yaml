@@ -297,3 +297,33 @@ advisories:
     affected:
       - type: model
         ids: [claude-opus-4-5-20251101]
+  - id: openai/gpt-live-1
+    title: 'OpenAI API retirement: gpt-live-1'
+    vendor: OpenAI
+    kind: shutdown
+    effective: 2027-06-01
+    announced: 2026-12-01
+    replacement: gpt-live-1.1
+    summary: >-
+      Imported from endoflife.date (openai-api-models): deprecated 2026-12-01, retires 2027-06-01.
+    source: https://developers.openai.com/api/docs/deprecations
+    references: [https://endoflife.date/openai-api-models]
+    origin: endoflife.date
+    affected:
+      - type: model
+        ids: [gpt-live-1, gpt-live-1.1]
+  - id: openai/gpt-realtime-2
+    title: 'OpenAI API retirement: gpt-realtime-2'
+    vendor: OpenAI
+    kind: shutdown
+    effective: 2027-06-01
+    announced: 2026-12-01
+    replacement: gpt-realtime-2.1
+    summary: >-
+      Imported from endoflife.date (openai-api-models): deprecated 2026-12-01, retires 2027-06-01.
+    source: https://developers.openai.com/api/docs/deprecations
+    references: [https://endoflife.date/openai-api-models]
+    origin: endoflife.date
+    affected:
+      - type: model
+        ids: [gpt-realtime-2]
