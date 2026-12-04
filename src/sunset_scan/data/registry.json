@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "registry_date": "2026-11-27",
- "count": 246,
+ "count": 249,
  "origins": {
   "curated": 148,
   "endoflife.date": 22,
-  "litellm": 76
+  "litellm": 79
  },
  "advisories": [
   {
@@ -5126,6 +5126,27 @@
    ]
   },
   {
+   "id": "mistral/mistral-medium-2604",
+   "title": "Mistral AI model mistral-medium-2604 deprecated (dates via LiteLLM)",
+   "vendor": "Mistral AI",
+   "kind": "shutdown",
+   "effective": "2027-04-30",
+   "summary": "LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://docs.mistral.ai/getting-started/models/"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "mistral-medium-2604"
+     ]
+    }
+   ]
+  },
+  {
    "id": "mistral/mistral-medium-3-5",
    "title": "Mistral AI model mistral-medium-3-5 deprecated (dates via LiteLLM)",
    "vendor": "Mistral AI",
@@ -5142,6 +5163,27 @@
      "type": "model",
      "ids": [
       "mistral-medium-3-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mistral/mistral-medium-3.5",
+   "title": "Mistral AI model mistral-medium-3.5 deprecated (dates via LiteLLM)",
+   "vendor": "Mistral AI",
+   "kind": "shutdown",
+   "effective": "2027-04-30",
+   "summary": "LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://docs.mistral.ai/getting-started/models/"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "mistral-medium-3.5"
      ]
     }
    ]
@@ -5205,6 +5247,27 @@
      "type": "model",
      "ids": [
       "voxtral-mini-latest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mistral/voxtral-mini-realtime-2602",
+   "title": "Mistral AI model voxtral-mini-realtime-2602 deprecated (dates via LiteLLM)",
+   "vendor": "Mistral AI",
+   "kind": "shutdown",
+   "effective": "2027-04-30",
+   "summary": "LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used. These are community-maintained; confirm on the provider's page.",
+   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "references": [
+    "https://docs.mistral.ai/getting-started/models/"
+   ],
+   "origin": "litellm",
+   "affected": [
+    {
+     "type": "model",
+     "ids": [
+      "voxtral-mini-realtime-2602"
      ]
     }
    ]
