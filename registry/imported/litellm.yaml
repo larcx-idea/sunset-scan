@@ -409,6 +409,34 @@ advisories:
     affected:
       - type: model
         ids: [moonshot-v1-auto]
+  - id: deepseek/deepseek-v4-flash
+    title: DeepSeek model deepseek-v4-flash deprecated (dates via LiteLLM)
+    vendor: DeepSeek
+    kind: shutdown
+    effective: 2026-09-10
+    summary: >-
+      LiteLLM's model map lists deprecation dates (DeepSeek: 2026-09-10). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://api-docs.deepseek.com/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [deepseek-v4-flash]
+  - id: deepseek/deepseek-v4-flash-vision-exp
+    title: DeepSeek model deepseek-v4-flash-vision-exp deprecated (dates via LiteLLM)
+    vendor: DeepSeek
+    kind: shutdown
+    effective: 2026-09-10
+    summary: >-
+      LiteLLM's model map lists deprecation dates (DeepSeek: 2026-09-10). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://api-docs.deepseek.com/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [deepseek-v4-flash-vision-exp]
   - id: mistral/labs-leanstral-1-5
     title: Mistral AI model labs-leanstral-1-5 deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -688,9 +716,9 @@ advisories:
     title: Google model gemini-omni-1.1-flash deprecated (dates via LiteLLM)
     vendor: Google
     kind: shutdown
-    effective: 2026-12-03
+    effective: 2026-12-10
     summary: >-
-      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-03). The earliest
+      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-10). The earliest
       is used. These are community-maintained; confirm on the provider's page.
     source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
     references: [https://ai.google.dev/gemini-api/docs/deprecations]
@@ -698,20 +726,6 @@ advisories:
     affected:
       - type: model
         ids: [gemini-omni-1.1-flash]
-  - id: google/gemini-live-2.5-flash-native-audio
-    title: Google model gemini-live-2.5-flash-native-audio deprecated (dates via LiteLLM)
-    vendor: Google
-    kind: shutdown
-    effective: 2026-12-13
-    summary: >-
-      LiteLLM's model map lists deprecation dates (Google (Vertex AI): 2026-12-13). The earliest
-      is used. These are community-maintained; confirm on the provider's page.
-    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
-    references: [https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions]
-    origin: litellm
-    affected:
-      - type: model
-        ids: [gemini-live-2.5-flash-native-audio]
   - id: google/gemini-4-argon
     title: Google model gemini-4-argon deprecated (dates via LiteLLM)
     vendor: Google
@@ -726,48 +740,20 @@ advisories:
     affected:
       - type: model
         ids: [gemini-4-argon]
-  - id: google/gemini-2.5-flash-preview-tts
-    title: Google model gemini-2.5-flash-preview-tts deprecated (dates via LiteLLM)
+  - id: google/lyria-realtime-exp
+    title: Google model lyria-realtime-exp deprecated (dates via LiteLLM)
     vendor: Google
     kind: shutdown
-    effective: 2026-12-18
+    effective: 2026-12-15
     summary: >-
-      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-18). The earliest
+      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-15). The earliest
       is used. These are community-maintained; confirm on the provider's page.
     source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
     references: [https://ai.google.dev/gemini-api/docs/deprecations]
     origin: litellm
     affected:
       - type: model
-        ids: [gemini-2.5-flash-preview-tts]
-  - id: google/gemini-2.5-pro-preview-tts
-    title: Google model gemini-2.5-pro-preview-tts deprecated (dates via LiteLLM)
-    vendor: Google
-    kind: shutdown
-    effective: 2026-12-18
-    summary: >-
-      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-18). The earliest
-      is used. These are community-maintained; confirm on the provider's page.
-    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
-    references: [https://ai.google.dev/gemini-api/docs/deprecations]
-    origin: litellm
-    affected:
-      - type: model
-        ids: [gemini-2.5-pro-preview-tts]
-  - id: google/gemini-3.1-flash-tts-preview
-    title: Google model gemini-3.1-flash-tts-preview deprecated (dates via LiteLLM)
-    vendor: Google
-    kind: shutdown
-    effective: 2026-12-18
-    summary: >-
-      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2026-12-18). The earliest
-      is used. These are community-maintained; confirm on the provider's page.
-    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
-    references: [https://ai.google.dev/gemini-api/docs/deprecations]
-    origin: litellm
-    affected:
-      - type: model
-        ids: [gemini-3.1-flash-tts-preview]
+        ids: [lyria-realtime-exp]
   - id: mistral/codestral-2508
     title: Mistral AI model codestral-2508 deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -796,6 +782,34 @@ advisories:
     affected:
       - type: model
         ids: [codestral-latest]
+  - id: mistral/mistral-code-fim-latest
+    title: Mistral AI model mistral-code-fim-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-12-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-12-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-code-fim-latest]
+  - id: mistral/mistral-code-latest
+    title: Mistral AI model mistral-code-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2026-12-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2026-12-31). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-code-latest]
   - id: anthropic/claude-opus-4-5
     title: Anthropic model claude-opus-4-5 deprecated (dates via LiteLLM)
     vendor: Anthropic
@@ -838,6 +852,48 @@ advisories:
     affected:
       - type: model
         ids: [gemini-3.7-flash]
+  - id: google/gemini-2.5-flash-preview-tts
+    title: Google model gemini-2.5-flash-preview-tts deprecated (dates via LiteLLM)
+    vendor: Google
+    kind: shutdown
+    effective: 2027-01-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2027-01-30). The earliest
+      is used. These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://ai.google.dev/gemini-api/docs/deprecations]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [gemini-2.5-flash-preview-tts]
+  - id: google/gemini-2.5-pro-preview-tts
+    title: Google model gemini-2.5-pro-preview-tts deprecated (dates via LiteLLM)
+    vendor: Google
+    kind: shutdown
+    effective: 2027-01-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2027-01-30). The earliest
+      is used. These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://ai.google.dev/gemini-api/docs/deprecations]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [gemini-2.5-pro-preview-tts]
+  - id: google/gemini-3.1-flash-tts-preview
+    title: Google model gemini-3.1-flash-tts-preview deprecated (dates via LiteLLM)
+    vendor: Google
+    kind: shutdown
+    effective: 2027-01-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Google (Gemini API): 2027-01-30). The earliest
+      is used. These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://ai.google.dev/gemini-api/docs/deprecations]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [gemini-3.1-flash-tts-preview]
   - id: google/gemini-2.5-flash-image
     title: Google model gemini-2.5-flash-image deprecated (dates via LiteLLM)
     vendor: Google
@@ -870,6 +926,20 @@ advisories:
     affected:
       - type: model
         ids: [gemini-2.5-flash-native-audio-preview-12-2025]
+  - id: google/gemini-live-2.5-flash-native-audio
+    title: Google model gemini-live-2.5-flash-native-audio deprecated (dates via LiteLLM)
+    vendor: Google
+    kind: shutdown
+    effective: 2027-03-31
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Google (Vertex AI): 2027-03-31). The earliest
+      is used. These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [gemini-live-2.5-flash-native-audio]
   - id: google/multimodalembedding
     title: Google model multimodalembedding deprecated (dates via LiteLLM)
     vendor: Google
@@ -954,6 +1024,48 @@ advisories:
     affected:
       - type: model
         ids: [mistral-large-2512]
+  - id: mistral/mistral-medium
+    title: Mistral AI model mistral-medium deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-medium]
+  - id: mistral/mistral-medium-2604
+    title: Mistral AI model mistral-medium-2604 deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-medium-2604]
+  - id: mistral/mistral-medium-3
+    title: Mistral AI model mistral-medium-3 deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-medium-3]
   - id: mistral/mistral-medium-3-5
     title: Mistral AI model mistral-medium-3-5 deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -968,6 +1080,20 @@ advisories:
     affected:
       - type: model
         ids: [mistral-medium-3-5]
+  - id: mistral/mistral-medium-3.5
+    title: Mistral AI model mistral-medium-3.5 deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-medium-3.5]
   - id: mistral/mistral-medium-latest
     title: Mistral AI model mistral-medium-latest deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -982,6 +1108,34 @@ advisories:
     affected:
       - type: model
         ids: [mistral-medium-latest]
+  - id: mistral/mistral-vibe-cli-latest
+    title: Mistral AI model mistral-vibe-cli-latest deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-vibe-cli-latest]
+  - id: mistral/mistral-vibe-cli-with-tools
+    title: Mistral AI model mistral-vibe-cli-with-tools deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [mistral-vibe-cli-with-tools]
   - id: mistral/voxtral-mini-2602
     title: Mistral AI model voxtral-mini-2602 deprecated (dates via LiteLLM)
     vendor: Mistral AI
@@ -1010,6 +1164,20 @@ advisories:
     affected:
       - type: model
         ids: [voxtral-mini-latest]
+  - id: mistral/voxtral-mini-realtime-2602
+    title: Mistral AI model voxtral-mini-realtime-2602 deprecated (dates via LiteLLM)
+    vendor: Mistral AI
+    kind: shutdown
+    effective: 2027-04-30
+    summary: >-
+      LiteLLM's model map lists deprecation dates (Mistral AI: 2027-04-30). The earliest is used.
+      These are community-maintained; confirm on the provider's page.
+    source: https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+    references: [https://docs.mistral.ai/getting-started/models/]
+    origin: litellm
+    affected:
+      - type: model
+        ids: [voxtral-mini-realtime-2602]
   - id: mistral/voxtral-mini-realtime-latest
     title: Mistral AI model voxtral-mini-realtime-latest deprecated (dates via LiteLLM)
     vendor: Mistral AI
